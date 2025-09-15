@@ -25,3 +25,6 @@ This project implements a **Deep learning model to classify images into 100 spor
 ## Results
 Accurately classifies images into 100 sports categories.
 Provides a real-time prediction and visualization pipeline using the pred_and_plot() function.
+
+## DataSet Link 
+-> Kaggle Sports Classification Dataset: https://www.kaggle.com/datasets/gpiosenka/sports-classification
